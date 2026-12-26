@@ -8,7 +8,10 @@
 Автоматизирую настройку серверов, мониторинг и выпуск обновлений. Перед изменениями проверяю, как они повлияют на безопасность и доступность сервисов. На стенде воспроизвожу сбои и проверяю исправления и откат.
 
 Ключевые навыки
-Linux, Astra Linux, FreeBSD, Proxmox VE, QEMU/KVM, LXC, TCP/IP, VLAN, BGP, OSPF, VPN, IPsec, pfSense, nftables, Zabbix, Ansible, Bash, Python, Go, Rust, C, Git, CI/CD, Asterisk, КриптоПро NGate.
+Инфраструктура — Linux, Astra Linux, FreeBSD, Proxmox VE, QEMU/KVM, LXC, Zabbix, Asterisk.
+Сети — TCP/IP, VLAN, BGP, OSPF, VPN, IPsec, OpenVPN.
+Безопасность — настройка ПАК со СКЗИ класса КС3, ГОСТ TLS, pfSense, nftables.
+Разработка и автоматизация — Go, Rust, C, Python, Bash, Ansible, Git, CI/CD.
 
 Профессиональный опыт
 Инфраструктура и виртуализация
